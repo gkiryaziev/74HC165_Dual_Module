@@ -1878,6 +1878,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VCC"
 			(power global)
 			(pin_numbers
@@ -2175,6 +2290,12 @@
 		(uuid "be921804-3ab2-42d9-b203-93e270aae961")
 	)
 	(junction
+		(at 123.19 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c05ae1a9-82b4-4d1a-982c-3f7e668ed9cc")
+	)
+	(junction
 		(at 138.43 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2217,6 +2338,16 @@
 	(no_connect
 		(at 135.89 55.88)
 		(uuid "c99e6793-d71f-4190-a2de-3f53e6b07fec")
+	)
+	(wire
+		(pts
+			(xy 137.16 41.91) (xy 123.19 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01758ca3-4675-4ffd-87b5-7ddb404d6580")
 	)
 	(wire
 		(pts
@@ -2420,6 +2551,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 41.91) (xy 123.19 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "226c6496-cbe9-4ed9-b486-d97a8c6d1e39")
+	)
+	(wire
+		(pts
 			(xy 58.42 129.54) (xy 76.2 129.54)
 		)
 		(stroke
@@ -2550,7 +2691,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 38.1) (xy 123.19 45.72)
+			(xy 123.19 38.1) (xy 123.19 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2687,6 +2828,16 @@
 			(type default)
 		)
 		(uuid "5046b8d2-2fbd-4682-ab05-ebfc76077b07")
+	)
+	(wire
+		(pts
+			(xy 137.16 38.1) (xy 137.16 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "521730d8-4cd4-4727-8200-282e591ae2a2")
 	)
 	(wire
 		(pts
@@ -3100,6 +3251,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 88.9) (xy 137.16 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bd8a608-d0ce-44a0-a49f-00e50d8d8017")
+	)
+	(wire
+		(pts
 			(xy 55.88 127) (xy 76.2 127)
 		)
 		(stroke
@@ -3277,6 +3438,16 @@
 			(type default)
 		)
 		(uuid "bfc0c180-41e3-452c-801f-b8a8e8779bf6")
+	)
+	(wire
+		(pts
+			(xy 137.16 95.25) (xy 123.19 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c132163f-c75b-44dc-b700-d72c6da2fc4e")
 	)
 	(wire
 		(pts
@@ -4040,9 +4211,8 @@
 				)
 			)
 		)
-		(property "Value" "R_Network08"
-			(at 47.244 148.59 90)
-			(hide yes)
+		(property "Value" "10k"
+			(at 47.244 123.952 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4131,7 +4301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18117098-61bd-47a9-98fa-5bbc9b0b7cd6")
-		(property "Reference" "SW14"
+		(property "Reference" "14"
 			(at 162.052 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4194,7 +4364,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW14")
+					(reference "14")
 					(unit 1)
 				)
 			)
@@ -4289,7 +4459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ee73dce-b4fb-4088-826c-4c866c8a6fe3")
-		(property "Reference" "SW5"
+		(property "Reference" "5"
 			(at 161.544 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4352,7 +4522,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW5")
+					(reference "5")
 					(unit 1)
 				)
 			)
@@ -4447,7 +4617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fa4565f-bf44-4242-9ae3-72febf8b191f")
-		(property "Reference" "SW0"
+		(property "Reference" "0"
 			(at 86.614 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4510,7 +4680,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW0")
+					(reference "0")
 					(unit 1)
 				)
 			)
@@ -4590,6 +4760,84 @@
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 137.16 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26a28c0e-659b-490b-bd74-f34b317147de")
+		(property "Reference" "#FLG01"
+			(at 137.16 36.195 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 137.16 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 137.16 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7c65768-741f-4715-942a-72db09113cee")
+		)
+		(instances
+			(project "74HC165_Dual_Module"
+				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -4863,7 +5111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ab2eb81-449a-4008-9b5d-0add7f756926")
-		(property "Reference" "SW10"
+		(property "Reference" "10"
 			(at 87.122 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4926,7 +5174,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW10")
+					(reference "10")
 					(unit 1)
 				)
 			)
@@ -4954,9 +5202,8 @@
 				)
 			)
 		)
-		(property "Value" "R_Network08"
-			(at 122.174 148.59 90)
-			(hide yes)
+		(property "Value" "10k"
+			(at 122.174 123.952 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5191,6 +5438,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 137.16 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "612ca955-4a6a-4f69-88f3-50cd1e52567a")
+		(property "Reference" "#FLG02"
+			(at 137.16 86.995 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 137.16 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 137.16 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1ef61db-cc05-424e-bc04-925cd2c161f1")
+		)
+		(instances
+			(project "74HC165_Dual_Module"
+				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 200.66 101.6 0)
 		(unit 1)
@@ -5359,7 +5684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "879ea516-edff-446b-aa39-18b5b292fece")
-		(property "Reference" "SW2"
+		(property "Reference" "2"
 			(at 86.614 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5422,7 +5747,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW2")
+					(reference "2")
 					(unit 1)
 				)
 			)
@@ -5517,7 +5842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eee34c7-9e9d-43c7-8443-053060cd53ee")
-		(property "Reference" "SW9"
+		(property "Reference" "9"
 			(at 87.122 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5580,7 +5905,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW9")
+					(reference "9")
 					(unit 1)
 				)
 			)
@@ -5834,7 +6159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a06bb01a-d6d9-4705-9173-f9b48794f9fe")
-		(property "Reference" "SW6"
+		(property "Reference" "6"
 			(at 161.544 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,7 +6222,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW6")
+					(reference "6")
 					(unit 1)
 				)
 			)
@@ -6318,7 +6643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9433880-f51c-4ba6-b689-a9134da0e9e1")
-		(property "Reference" "SW7"
+		(property "Reference" "7"
 			(at 161.544 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6381,7 +6706,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW7")
+					(reference "7")
 					(unit 1)
 				)
 			)
@@ -6398,7 +6723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb56aa29-997c-4216-994f-670dcae29991")
-		(property "Reference" "SW8"
+		(property "Reference" "8"
 			(at 86.614 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6461,7 +6786,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW8")
+					(reference "8")
 					(unit 1)
 				)
 			)
@@ -6478,7 +6803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c51675b1-6a0e-4886-8668-f0df0efc39da")
-		(property "Reference" "SW13"
+		(property "Reference" "13"
 			(at 162.052 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6541,7 +6866,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW13")
+					(reference "13")
 					(unit 1)
 				)
 			)
@@ -6558,7 +6883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c531bac8-ef06-41a1-9a66-27db0997eb7b")
-		(property "Reference" "SW1"
+		(property "Reference" "1"
 			(at 86.614 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6946,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW1")
+					(reference "1")
 					(unit 1)
 				)
 			)
@@ -6638,7 +6963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca41e1ba-c59e-4a6a-862a-e8fd7e4098a3")
-		(property "Reference" "SW4"
+		(property "Reference" "4"
 			(at 161.544 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6701,7 +7026,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW4")
+					(reference "4")
 					(unit 1)
 				)
 			)
@@ -6718,7 +7043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce6fbfc6-e69a-42a7-9b91-115e890b8c4b")
-		(property "Reference" "SW15"
+		(property "Reference" "15"
 			(at 162.052 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6781,7 +7106,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW15")
+					(reference "15")
 					(unit 1)
 				)
 			)
@@ -6959,7 +7284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dab625c7-9cbc-4357-8603-6a4743f10732")
-		(property "Reference" "SW12"
+		(property "Reference" "12"
 			(at 162.052 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7022,7 +7347,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW12")
+					(reference "12")
 					(unit 1)
 				)
 			)
@@ -7121,7 +7446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec3d407c-4e8f-4612-aca3-27c1c340bf1a")
-		(property "Reference" "SW11"
+		(property "Reference" "11"
 			(at 87.122 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7184,7 +7509,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW11")
+					(reference "11")
 					(unit 1)
 				)
 			)
@@ -7279,7 +7604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f73ae640-3718-490d-a0a1-3a0c5136a57a")
-		(property "Reference" "SW3"
+		(property "Reference" "3"
 			(at 86.614 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7342,7 +7667,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "SW3")
+					(reference "3")
 					(unit 1)
 				)
 			)

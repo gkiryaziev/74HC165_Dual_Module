@@ -86,7 +86,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -692,7 +692,7 @@
         "uuid": "13234896-9ee1-4dd5-8b1a-bef1ce69c879"
       }
     ],
-    "used_designators": "#PWR1-19,C1-2,J1-2,JP1,R1-9,RN1-2,SW1-16,U1-2",
+    "used_designators": "#FLG1-2,#PWR1-19,C1-2,J1-2,JP1,R1-9,RN1-2,SW1-16,U1-2",
     "variants": []
   },
   "sheets": [

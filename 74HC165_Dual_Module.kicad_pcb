@@ -2427,7 +2427,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Network08"
+		(property "Value" "10k"
 			(at 11.43 2.31 0)
 			(layer "F.Fab")
 			(uuid "6a3b513d-d7da-449a-973e-ddfb2d34340f")
@@ -5634,7 +5634,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Network08"
+		(property "Value" "10k"
 			(at 11.43 2.31 0)
 			(layer "F.Fab")
 			(uuid "1ec76f1c-3465-44ef-b86b-479d107b188b")
