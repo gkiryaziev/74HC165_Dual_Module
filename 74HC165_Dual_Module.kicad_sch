@@ -4301,7 +4301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18117098-61bd-47a9-98fa-5bbc9b0b7cd6")
-		(property "Reference" "14"
+		(property "Reference" "7"
 			(at 162.052 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4364,7 +4364,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "14")
+					(reference "7")
 					(unit 1)
 				)
 			)
@@ -4459,7 +4459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ee73dce-b4fb-4088-826c-4c866c8a6fe3")
-		(property "Reference" "5"
+		(property "Reference" "14"
 			(at 161.544 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4522,7 +4522,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "5")
+					(reference "14")
 					(unit 1)
 				)
 			)
@@ -4617,7 +4617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fa4565f-bf44-4242-9ae3-72febf8b191f")
-		(property "Reference" "0"
+		(property "Reference" "9"
 			(at 86.614 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4680,7 +4680,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "0")
+					(reference "9")
 					(unit 1)
 				)
 			)
@@ -5111,7 +5111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ab2eb81-449a-4008-9b5d-0add7f756926")
-		(property "Reference" "10"
+		(property "Reference" "3"
 			(at 87.122 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5174,7 +5174,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "10")
+					(reference "3")
 					(unit 1)
 				)
 			)
@@ -5684,7 +5684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "879ea516-edff-446b-aa39-18b5b292fece")
-		(property "Reference" "2"
+		(property "Reference" "11"
 			(at 86.614 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5747,7 +5747,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "2")
+					(reference "11")
 					(unit 1)
 				)
 			)
@@ -5842,7 +5842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eee34c7-9e9d-43c7-8443-053060cd53ee")
-		(property "Reference" "9"
+		(property "Reference" "2"
 			(at 87.122 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5905,7 +5905,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "9")
+					(reference "2")
 					(unit 1)
 				)
 			)
@@ -6159,7 +6159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a06bb01a-d6d9-4705-9173-f9b48794f9fe")
-		(property "Reference" "6"
+		(property "Reference" "15"
 			(at 161.544 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6222,7 +6222,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "6")
+					(reference "15")
 					(unit 1)
 				)
 			)
@@ -6643,7 +6643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9433880-f51c-4ba6-b689-a9134da0e9e1")
-		(property "Reference" "7"
+		(property "Reference" "16"
 			(at 161.544 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6706,7 +6706,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "7")
+					(reference "16")
 					(unit 1)
 				)
 			)
@@ -6723,7 +6723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb56aa29-997c-4216-994f-670dcae29991")
-		(property "Reference" "8"
+		(property "Reference" "1"
 			(at 86.614 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,7 +6786,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "8")
+					(reference "1")
 					(unit 1)
 				)
 			)
@@ -6803,7 +6803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c51675b1-6a0e-4886-8668-f0df0efc39da")
-		(property "Reference" "13"
+		(property "Reference" "6"
 			(at 162.052 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6866,7 +6866,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "13")
+					(reference "6")
 					(unit 1)
 				)
 			)
@@ -6883,7 +6883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c531bac8-ef06-41a1-9a66-27db0997eb7b")
-		(property "Reference" "1"
+		(property "Reference" "10"
 			(at 86.614 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6946,7 +6946,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "1")
+					(reference "10")
 					(unit 1)
 				)
 			)
@@ -6963,7 +6963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca41e1ba-c59e-4a6a-862a-e8fd7e4098a3")
-		(property "Reference" "4"
+		(property "Reference" "13"
 			(at 161.544 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7026,7 +7026,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "4")
+					(reference "13")
 					(unit 1)
 				)
 			)
@@ -7043,7 +7043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce6fbfc6-e69a-42a7-9b91-115e890b8c4b")
-		(property "Reference" "15"
+		(property "Reference" "8"
 			(at 162.052 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7106,7 +7106,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "15")
+					(reference "8")
 					(unit 1)
 				)
 			)
@@ -7284,7 +7284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dab625c7-9cbc-4357-8603-6a4743f10732")
-		(property "Reference" "12"
+		(property "Reference" "5"
 			(at 162.052 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7347,7 +7347,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "12")
+					(reference "5")
 					(unit 1)
 				)
 			)
@@ -7446,7 +7446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec3d407c-4e8f-4612-aca3-27c1c340bf1a")
-		(property "Reference" "11"
+		(property "Reference" "4"
 			(at 87.122 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7509,7 +7509,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "11")
+					(reference "4")
 					(unit 1)
 				)
 			)
@@ -7604,7 +7604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f73ae640-3718-490d-a0a1-3a0c5136a57a")
-		(property "Reference" "3"
+		(property "Reference" "12"
 			(at 86.614 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7667,7 +7667,7 @@
 		(instances
 			(project "74HC165_Dual_Module"
 				(path "/13234896-9ee1-4dd5-8b1a-bef1ce69c879"
-					(reference "3")
+					(reference "12")
 					(unit 1)
 				)
 			)

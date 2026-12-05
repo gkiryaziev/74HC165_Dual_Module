@@ -6,13 +6,19 @@ A 16-channel digital input expansion module based on two **74HC165** SMD shift r
 * **Channels:** 16 digital inputs
 
 ## Schematic
-![Schematic](/schematic.png?raw=true)
+![Schematic](/schematic.jpg?raw=true)
 
 ## PCB
-![PCB](/pcb.png?raw=true)
+![PCB](/pcb.jpg?raw=true)
 
 ## 3D View
-![3D View](/3d.png?raw=true)
+![3D View](/3d.jpg?raw=true)
+
+## Photo
+![Photo 1](/img1.jpg?raw=true)
+![Photo 2](/img2.jpg?raw=true)
+
+*Note: Photo shows the initial prototype — the current version has been refined.*
 
 ## License
 This project is licensed under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
